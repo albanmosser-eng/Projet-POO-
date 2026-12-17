@@ -1,32 +1,22 @@
-# reglages.py : les constantes du jeu
-
 # Fenêtre
-LARGEUR_ECRAN = 900
-HAUTEUR_ECRAN = 550
-FPS = 60
-
-# Niveau
-T = 48                       # taille d'un bloc en pixels
-SOL = HAUTEUR_ECRAN - T      # hauteur du sol
-LARGEUR_NIVEAU = 75 * T      # le niveau est plus large que l'écran
+LARGEUR: int = 900
+HAUTEUR: int = 550
+FPS: int = 60
 
 # Joueur
-VITESSE = 5
-VITESSE_COURSE = 9
-GRAVITE = 0.8
-SAUT = -16
+VITESSE: int = 5
+VITESSE_COURSE: int = 9
+GRAVITE: float = 0.8
+SAUT: int = -16
 
-# Couleurs (rouge, vert, bleu)
-CIEL = (100, 150, 255)
-HERBE = (60, 190, 60)
-TERRE = (170, 100, 40)
-ROUGE = (220, 30, 30)
-BLEU = (30, 60, 200)
-BRIQUE = (200, 80, 20)
-SURPRISE = (250, 195, 45)
-BLOC_VIDE = (140, 105, 75)
-PIERRE = (150, 150, 165)
-TUYAU = (0, 170, 0)
-PIECE = (255, 205, 30)
-NOIR = (0, 0, 0)
-BLANC = (255, 255, 255)
+# Sol
+SOL: int = 500
+
+# Mur
+MUR_HAUTEUR: int = 200
+
+# Couleurs
+BLEU: tuple[int, int, int] = (100, 150, 255)
+VERT: tuple[int, int, int] = (60, 190, 60)
+ROUGE: tuple[int, int, int] = (220, 30, 30)
+NOIR: tuple[int, int, int] = (0, 0, 0)
